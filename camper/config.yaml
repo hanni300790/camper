@@ -1,0 +1,21 @@
+name: Unser Camper
+version: "1.0.0"
+slug: camper
+description: Buchungskalender für den Familiencamper mit Anfragen und Zusagen
+arch:
+  - amd64
+init: false
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:van-utility
+panel_title: Camper
+options:
+  access_team: ""
+  access_aud: ""
+  email_ich: ""
+  email_papa: ""
+schema:
+  access_team: str
+  access_aud: str
+  email_ich: str
+  email_papa: str
